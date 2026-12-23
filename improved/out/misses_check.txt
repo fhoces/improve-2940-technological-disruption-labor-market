@@ -1,0 +1,27 @@
+bars   1880-1900 1900s 1910s 1920s 1930s 1940s 1950s 1960s 1970s 1980s 1990s 2000s 2010s
+paper  0.180 0.107 0.127 0.151 0.138 0.211 0.158 0.199 0.144 0.149 0.112 0.119 0.096
+here   0.181 0.108 0.130 0.149 0.137 0.216 0.159 0.197 0.146 0.146 0.088 0.126 0.096
+
+1. 1990s bar with 2000 coded through occ1990dd too: 0.099 (paper 0.112, here 0.088)
+
+2. bars of the 1990s, 2000s and 2010s, paper 0.112 0.119 0.096
+   as in the result: 0.088 0.126 0.096 | within 4 percent: 11 of 13
+   no move at all: 0.119 0.119 0.133 | within 4 percent: 11 of 13
+   without the supervisors: 0.099 0.126 0.096 | within 4 percent: 11 of 13
+   without the move of farm owners and managers: 0.098 0.123 0.095 | within 4 percent: 12 of 13
+   without the move of personnel specialists: 0.102 0.121 0.098 | within 4 percent: 12 of 13
+   without the move of transportation supervisors: 0.084 0.126 0.096 | within 4 percent: 11 of 13
+   without the move of attendants, 2010 and 2019: 0.088 0.124 0.096 | within 4 percent: 12 of 13
+   without the move of market researchers: 0.086 0.127 0.096 | within 4 percent: 11 of 13
+   without the move of computer operators: 0.088 0.126 0.098 | within 4 percent: 11 of 13
+   without the move of personal care aides, 2018: 0.088 0.126 0.110 | within 4 percent: 10 of 13
+   without the move of stock clerks, 2018: 0.088 0.126 0.116 | within 4 percent: 10 of 13
+   with 13-1141 and 13-1151, split off from the personnel code after 2000, moved like it: 0.088 0.123 0.096 | within 4 percent: 12 of 13
+   Two moves left out together, tried only after the result was seen, not adopted:
+   without farm owners and managers, and personnel specialists: 0.112 0.119 0.097 | within 4 percent: 13 of 13
+   without food service and lodging managers, and personnel specialists: 0.113 0.121 0.098 | within 4 percent: 13 of 13
+
+3. everybody with an occupation in every year: 0.181 0.108 0.130 0.149 0.124 0.216 0.231 0.174 0.158 0.140 0.084 0.112 0.109 | within 4 percent: 5 of 13
+   paper: rule of the plan, the last three bars below every earlier one: False (highest of the three 0.119, their average 0.109, lowest earlier 0.107); average of the last three the lowest of any three in a row: True (0.109, next 0.127)
+   literal reading: rule of the plan, the last three bars below every earlier one: False (highest of the three 0.112, their average 0.102, lowest earlier 0.108); average of the last three the lowest of any three in a row: True (0.102, next 0.112)
+   result: rule of the plan, the last three bars below every earlier one: False (highest of the three 0.126, their average 0.103, lowest earlier 0.108); average of the last three the lowest of any three in a row: True (0.103, next 0.120)

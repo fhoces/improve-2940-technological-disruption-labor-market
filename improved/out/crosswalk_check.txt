@@ -1,0 +1,7 @@
+2000 codes with no occ1990dd: [], share of workers 0.0000
+codes whose set of two-digit groups is the same as printed: 1950: 268 of 268, 1960: 295 of 295, 1970: 437 of 440, 1980: 503 of 503, 1990: 499 of 501
+occ1970 220 Office managers, n.e.c.: printed ['43'], ours {'11': 0.976, '13': 0.024} (occ1990dd 22)
+occ1970 230 Restaurant, cafeteria, and bar managers: printed ['35'], ours {'11': 0.976, '13': 0.024} (occ1990dd 22)
+occ1970 233 Sales managers, except retail trade: printed ['41'], ours {'11': 0.893, '27': 0.107} (occ1990dd 13)
+occ1990 17 Managers, food serving and lodging establishments: printed ['35'], ours {'11': 0.976, '13': 0.024} (occ1990dd 22)
+occ1990 21 Managers, service organizations, n.e.c.: printed ['39'], ours {'11': 0.976, '13': 0.024} (occ1990dd 22)

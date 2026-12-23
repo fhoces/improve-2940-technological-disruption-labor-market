@@ -1,0 +1,8 @@
+passed  worked example of the paper gives a churn of 1
+passed  equal shares give a churn of 0
+passed  transportation attendants are in the groups the authors print
+passed  the one command runs from the extract to Figure 3
+passed  series B: 13 bars equal to a person-by-person count
+passed  series A: 13 bars equal to a person-by-person count
+passed  a file sorted by year and read in small pieces gives the same bars
+passed  persons outside the restriction do not count

@@ -1,0 +1,48 @@
+CHECKS, 2026-12-23. Shares in points or as fractions of employment; bars of Figure 3 read from the drawing.
+
+1. The extract
+passed  14 samples, one for each year of the figure, 44,745,663 persons aged 18 to 64. No sample is missing and none is there twice. Every person is either counted or left out for a printed reason (ages, institutions, not employed, no civilian occupation).
+
+2. Crosswalk (rebuilt from Dorn's files and the 2000 sample, against the authors' printed table)
+passed  Same two-digit groups for 268 of 268 codes of 1950, 295 of 295 of 1960, 437 of 440 of 1970, 503 of 503 of 1980, 499 of 501 of 1990 (2,002 of 2,007). The other five are managers the authors moved by hand. The moves in the code were set from that table, so this is agreement by construction where a move was needed. The printed groups are used in the result.
+
+3. Figure 1 (six groups, series A, 14 of its years, read from the drawing)
+passed  Mean gap 0.09 to 0.24 share points in every year, with everybody who has an occupation to 1930 and the employed from 1940. With everybody in every year the gap is 1.0 to 1.8 points from 1960 to 2010.
+
+4. Numbers in the text: out/text_check.txt
+passed  farming fell 7.7 points 1880 to 1900 (nearly 8) and 13.6 points 1940 to 1970 (more than 13); transportation 1940 and 1970: 15.1 and 8.0 against 15 and 8; blue-collar 2010: 20.1 against 20.
+short   blue-collar 1880: 37.5 against "about 40"; Figure 1 itself is drawn at 37.6.
+not run numbers of 2012 and 2022: those years are not in the extract.
+
+5. Figure 3, the main output (rule: every one of the 13 bars within 4 percent)
+MISSED  11 of 13 bars within 4 percent. The 1990s bar is 22 percent low and the 2000s bar 5 percent high.
+period      paper   here    ratio
+1880-1900   0.180   0.181   1.005  within
+1900s       0.107   0.108   1.012  within
+1910s       0.127   0.130   1.026  within
+1920s       0.151   0.149   0.985  within
+1930s       0.138   0.137   0.992  within
+1940s       0.211   0.216   1.020  within
+1950s       0.158   0.159   1.000  within
+1960s       0.199   0.197   0.989  within
+1970s       0.144   0.146   1.015  within
+1980s       0.149   0.146   0.980  within
+1990s       0.112   0.088   0.784
+2000s       0.119   0.126   1.053
+2010s       0.096   0.096   0.995  within
+Literal reading of who counts as a worker (everybody with an occupation in every year): 5 of 13.
+Series A (occ1950 in every year): 8 of 13; its 1960s bar is 0.162 against 0.199, which points to series B.
+
+6. The claim (1990 to 2017 less disruptive than any earlier period)
+FAILS   the rule set before any run: the last three bars together below every earlier one, read as each bar. Result: highest of the three 0.126, lowest earlier 0.108. The paper's own bars do not meet it either (0.119 and 0.107), so the rule was stricter than the claim.
+mixed   the same rule read as the average of the three: 0.103 here, below 0.108. The paper's own bars: 0.109 against 0.107, not below.
+holds   a second rule, written after the first had failed in an earlier run: the average of the last three is the lowest of any three in a row. Here 0.103 (next lowest 0.120), paper 0.109 (0.127). It is a description, not a test set in advance.
+
+7. Where the two misses can come from: out/misses_check.txt
+found   Both bars depend on which codes are moved between groups from 2000 on. The authors' list of moves is not published. With no move at all the last three bars are 0.119, 0.119 and 0.133 against 0.112, 0.119 and 0.096. No single change tried brings all 13 bars within 4 percent. Two pairs of moves left out do (for example farm owners and managers with personnel specialists: 0.112, 0.119 and 0.097). They were tried after the result was seen and are not adopted.
+
+8. Test on made-up files: 8 of 8 passed (test/RESULT.txt).
+
+9. Second check, by another agent
+passed  The 13 bars computed from the extract with separate code, before the code here was read. The first ten agree within 0.0003 at the first try. The last three depend on the moves of codes from 2000 on; with the same moves all 13 agree to four decimals, before and after the correction below.
+fixed   One move contradicted the authors' printed table: transportation attendants (39-6030). See choices.tsv. The bars of the 1980s, 1990s and 2000s went from 0.1455, 0.0872 and 0.1260 to 0.1458, 0.0879 and 0.1257. The count of matches did not change. A test fails on the old move.

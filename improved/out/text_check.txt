@@ -1,0 +1,12 @@
+farming 1880	paper more than 40	here 41.2
+farming 1970	paper about 3	here 3.0
+farming, fall 1880 to 1900 (points)	paper nearly 8	here 7.7
+farming, fall 1940 to 1970 (points)	paper more than 13	here 13.6
+blue-collar 1880	paper about 40	here 37.5
+blue-collar 2010	paper 20	here 20.1
+transportation 1940 (series B)	paper 15	here 15.1
+transportation 1970 (series B)	paper 8	here 8.0
+professional 1880	paper less than 10	here 9.2
+groups in series B: 22 ['11', '13', '15', '17', '19', '21', '23', '25', '27', '29', '31', '33', '35', '37', '39', '41', '43', '45', '47', '49', '51', '53']
+paper (drawn bars) | mean of each three bars in a row: [0.138, 0.128, 0.139, 0.167, 0.169, 0.19, 0.167, 0.164, 0.135, 0.127, 0.109] | last (1990s to 2010s) is the lowest: True | each earlier single bar above that mean: False | three bars after 1990 vs lowest earlier: [0.112, 0.119, 0.096] 0.107
+here, series B | mean of each three bars in a row: [0.14, 0.129, 0.139, 0.167, 0.17, 0.19, 0.167, 0.163, 0.127, 0.12, 0.103] | last (1990s to 2010s) is the lowest: True | each earlier single bar above that mean: True | three bars after 1990 vs lowest earlier: [0.088, 0.126, 0.096] 0.108

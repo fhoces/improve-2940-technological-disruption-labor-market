@@ -1,0 +1,15 @@
+file	address	date	how	sha256
+extract.csv.gz	https://usa.ipums.org	2026-12-23	extract of 14 samples, ages 18 to 64, 44,745,663 persons, ordered with a free account; not redistributed	edd336041f61cfc1eab1c6e5d2337b44b978352c828a6037d9e3d60289113e81
+paper.pdf	https://www.nber.org/papers/w33323	2026-12-23	saved copy	07372e6c1a8a3c0194214490f49653dcc3b6b32ffeca4c38cfe57ad8255ba5ed
+appendix.pdf	https://www.economicstrategygroup.org/publication/deming_ong_summers/	2026-12-23	saved copy	b8a637da08a23a0058a314e95fbf860bd71c960b7dab3f5ebda4ea5cd51d453d
+ipums/occ1950_titles.tsv	https://usa.ipums.org/usa-action/variables/OCC1950	2026-12-23	list of codes and titles, saved from the page	
+ipums/occ1960.html	https://usa.ipums.org/usa/volii/occ1960.shtml	2026-12-23	saved page	
+ipums/occ1970.html	https://usa.ipums.org/usa/volii/occ1970.shtml	2026-12-23	saved page	
+ipums/occ1980.html	https://usa.ipums.org/usa/volii/occ1980.shtml	2026-12-23	saved page	
+ipums/occ1990.html	https://usa.ipums.org/usa/volii/occ1990.shtml	2026-12-23	saved page	
+dorn/occ1950_occ1990dd.zip	https://www.ddorn.net/data/occ1950_occ1990dd.zip	2026-12-23	download	f1af13d71442d5e1d73b4e7ea10e77d4cd0fe4c42fd55c77cd827c9258d2bda5
+dorn/occ1960_occ1990dd.zip	https://www.ddorn.net/data/occ1960_occ1990dd.zip	2026-12-23	download	e0ed0eebe820601ada52601392320682b8bb8ca1bf695f2d78d731a55b619df9
+dorn/occ1970_occ1990dd.zip	https://www.ddorn.net/data/occ1970_occ1990dd.zip	2026-12-23	download	9e54bda78a24af90f2833f98fec30962e9ed85bdbade921b94a27dcacc55f110
+dorn/occ1980_occ1990dd.zip	https://www.ddorn.net/data/occ1980_occ1990dd.zip	2026-12-23	download	3f32d6544e0203bf775ac41f5bb9a769ba1938044293516d5ef56f71866afa88
+dorn/occ1990_occ1990dd.zip	https://www.ddorn.net/data/occ1990_occ1990dd.zip	2026-12-23	download	0f3e32ed48efa5fb6cde7a221a1789281291d1dafc974c08df4ae932973c7fca
+dorn/occ2000_occ1990dd.zip	https://www.ddorn.net/data/occ2000_occ1990dd.zip	2026-12-23	download	3ae640a70083a3b24037e5328ab635c93863ab1fbb475fd8c92c0cbc97946b53
