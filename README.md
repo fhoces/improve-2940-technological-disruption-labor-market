@@ -6,7 +6,8 @@ NBER Working Paper 33323, January 2025.
 
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written by the census
 project from the paper and its data appendix, that computes the change in the mix of jobs for every decade since 1880 (Figure 3 of the paper)
-from census microdata. Eleven of the 13 bars come within 4 percent of the figure. The 1990s and the 2000s do not. Everything is in `improved/`.
+from census microdata. Eleven of the 13 bars come within 4 percent of the figure, and the 2000s (0.126 against 0.119) within 10 percent, the census match rule
+since 29 December 2026. The 1990s bar (0.088 against 0.112) misses. Everything is in `improved/`.
 The repository holds none of the authors' materials and no data of IPUMS. It is not a product of the authors, the NBER or IPUMS.
 
 ## Where to get the original materials

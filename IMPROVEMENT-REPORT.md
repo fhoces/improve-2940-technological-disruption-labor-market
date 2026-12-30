@@ -6,7 +6,7 @@
 | Authors | David J. Deming, Christopher Ong, Lawrence H. Summers, 2025 |
 | Version used | NBER Working Paper 33323, January 2025, https://www.nber.org/papers/w33323, with the data appendix of the Aspen Economic Strategy Group, https://www.economicstrategygroup.org/publication/deming_ong_summers/ |
 | Census score before | 2 of 6: code and data not published; the data appendix is a document |
-| Census score after | 4 of 6: the whole chain runs from the census microdata, and two of the 13 bars of Figure 3 are not within 4 percent; mark "our code" |
+| Census score after | 4 of 6: the whole chain runs from the census microdata, and the 1990s bar of Figure 3 is not within 10 percent, the census match rule since 29 December 2026 (two of the 13 bars were not within 4 percent, the rule when this was written); mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 10.70 dollars at API list prices: 4.89 for the searches, the code and its checks and 5.81 for the second check and this repository |
@@ -90,4 +90,4 @@ There is no `original/` folder: the authors published no files. In `improved/`: 
 
 ## Note of 29 December 2026: the 10 percent match rule
 
-On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 4 of 6, does not change.
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 4 of 6, does not change. The 2000s bar, 0.126 against 0.119 (5.9 percent above), now matches; the 1990s bar, 0.088 against 0.112 (21 percent below), still misses, so Figure 3 is still missed.
