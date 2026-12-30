@@ -5,8 +5,8 @@
 | Study | Technological Disruption in the Labor Market |
 | Authors | David J. Deming, Christopher Ong, Lawrence H. Summers, 2025 |
 | Version used | NBER Working Paper 33323, January 2025, https://www.nber.org/papers/w33323, with the data appendix of the Aspen Economic Strategy Group, https://www.economicstrategygroup.org/publication/deming_ong_summers/ |
-| Census score before | 3 of 7: code and data not published; the data appendix is a document |
-| Census score after | 5 of 7: the whole chain runs from the census microdata, and two of the 13 bars of Figure 3 are not within 4 percent; mark "our code" |
+| Census score before | 2 of 6: code and data not published; the data appendix is a document |
+| Census score after | 4 of 6: the whole chain runs from the census microdata, and two of the 13 bars of Figure 3 are not within 4 percent; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 10.70 dollars at API list prices: 4.89 for the searches, the code and its checks and 5.81 for the second check and this repository |
