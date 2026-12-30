@@ -87,3 +87,7 @@ The first line needs the files listed in `inputs/README.md`, stops when one is m
 
 ## 9. Files
 There is no `original/` folder: the authors published no files. In `improved/`: `run.sh` and `code/`, the programs; `test/`, the test and its result; `out/`, checks, choices, variants, the shares of the 22 groups of jobs and the 13 bars; `inputs/README.md`, what to save first, and `inputs/SOURCES.tsv`, where every input comes from.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 4 of 6, does not change.
