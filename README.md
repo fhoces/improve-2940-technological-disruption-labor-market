@@ -4,6 +4,8 @@ NBER Working Paper 33323, January 2025.
 
 **What was improved, and how it was checked: see the report, [IMPROVEMENT-REPORT.md](IMPROVEMENT-REPORT.md).**
 
+**Level since 31 December 2026.** The study as published: 2 of 6. With this improvement: 6 of 6. The level with this improvement went from 4 to 6: 12 of the 13 bars of Figure 3 match and the paper's claim holds, so the one missed bar, the 1990s, no longer stops the match. See the note of that date at the end of the report.
+
 This repository holds one improvement made by the census of quantitative analyses of AI and the US economy: Python code, written by the census
 project from the paper and its data appendix, that computes the change in the mix of jobs for every decade since 1880 (Figure 3 of the paper)
 from census microdata. Eleven of the 13 bars come within 4 percent of the figure, and the 2000s (0.126 against 0.119) within 10 percent, the census match rule

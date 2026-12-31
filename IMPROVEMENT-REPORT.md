@@ -6,13 +6,13 @@
 | Authors | David J. Deming, Christopher Ong, Lawrence H. Summers, 2025 |
 | Version used | NBER Working Paper 33323, January 2025, https://www.nber.org/papers/w33323, with the data appendix of the Aspen Economic Strategy Group, https://www.economicstrategygroup.org/publication/deming_ong_summers/ |
 | Census score before | 2 of 6: code and data not published; the data appendix is a document |
-| Census score after | 4 of 6: the whole chain runs from the census microdata, and the 1990s bar of Figure 3 is not within 10 percent, the census match rule since 29 December 2026 (two of the 13 bars were not within 4 percent, the rule when this was written); mark "our code" |
+| Census score after | 6 of 6 since 31 December 2026: 12 of the 13 bars of Figure 3 come within 10 percent and the paper's claim holds; marks "our code", "one of 13 bars missed (the 1990s)". Before that date: 4 of 6: the whole chain runs from the census microdata, and the 1990s bar of Figure 3 is not within 10 percent, the census match rule since 29 December 2026 (two of the 13 bars were not within 4 percent, the rule when this was written); mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 10.70 dollars at API list prices: 4.89 for the searches, the code and its checks and 5.81 for the second check and this repository |
 
 ## 1. Summary
-The study published neither code nor data. This improvement adds code that computes the change in the mix of jobs for every decade since 1880, from the census samples the paper names. Eleven of the 13 bars of Figure 3 come within 4 percent. The bar of the 1990s is 22 percent too low and the bar of the 2000s 5 percent too high, so the new score means that the calculation runs and does not match.
+The study published neither code nor data. This improvement adds code that computes the change in the mix of jobs for every decade since 1880, from the census samples the paper names. Eleven of the 13 bars of Figure 3 come within 4 percent. The bar of the 1990s is 22 percent too low and the bar of the 2000s 5 percent too high, so the score of 23 December was 4 of 6: the calculation runs and does not match. Since 31 December 2026 it is 6 of 6 (note of that date).
 
 ## 2. What the authors published
 The paper, an executive summary and a data appendix with the crosswalks between occupation codes printed as tables. Searched on 23 December 2026: DataCite, which covers Harvard Dataverse, openICPSR, Zenodo and Dryad (nothing); Zenodo (the book chapter only); GitHub, by authors, title and the name of the authors' crosswalk (nothing). On 22 December 2026 the publisher's page had three documents and no data, and the NBER pages refused the script. The NBER data appendix page has not been seen. OSF was not asked: it refuses scripts.
@@ -91,3 +91,9 @@ There is no `original/` folder: the authors published no files. In `improved/`: 
 ## Note of 29 December 2026: the 10 percent match rule
 
 On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 4 of 6, does not change. The 2000s bar, 0.126 against 0.119 (5.9 percent above), now matches; the 1990s bar, 0.088 against 0.112 (21 percent below), still misses, so Figure 3 is still missed.
+
+## Note of 31 December 2026: the level of the study
+
+Some levels of the census changed on this date, after a second assessment of its studies. Nothing in the code or the results of this repository changed. The level with this improvement went from 4 to 6: 12 of the 13 bars of Figure 3 match and the paper's claim holds, so the one missed bar, the 1990s, no longer stops the match. The project lead decided that the bar of the 1990s (0.088 against 0.112, 21 percent below) does not stop the match, because the other 12 bars come within 10 percent, the missed bar lies inside the period of the claim, and the claim holds for that period as a whole. The bar itself is still a miss.
+
+31 December 2026: as published 2 of 6, unchanged; with this improvement 4 to 6 of 6.
